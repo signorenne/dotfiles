@@ -1,0 +1,10 @@
+#+title: xn1c0's dotfiles
+
+ This repository contains my personal dotfiles.
+ They are stored here for convenience so that i may quickly access them on new machines or new installs.
+
+* What are dotfiles?
+Dotfiles are the customization files that are used to personalize your Linux or other Unix-based system.
+
+* How to manage your own dotfiles
+There are a hundred ways to manage your dotfiles. Personally, i use [[https://www.chezmoi.io/][chezmoi]] for managing my dotfiles.
